@@ -1,1 +1,6 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+    --primary-color: rgb(97, 69, 151);
+    --accent-color: rgb(196, 172, 245);
+    --secondary-color: black;
+}
